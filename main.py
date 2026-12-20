@@ -6,7 +6,8 @@ snack-for-stories barter economy until data resurrects us.
 """
 import os
 
-# Revised: 'resurrects us' keeps the medieval register.
+# Revised twice: 'resurrects us' keeps the medieval
+# register and closes the single sentence (140 chars).
 TEXT = (
     "When the Wi-Fi dies, we light candles, blame the router "
     "like a cursed idol, and trade snacks for stories until "
